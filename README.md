@@ -6,9 +6,9 @@
 
 
 
-![STM32](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/main/STM32%20LAB%202%20-%20TIMER%20INTERRUPT%20and%20LED%20SCANNING/11.%20Digital%20Clock%20and%20Led%20Matrix%20System.png)
-![C](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/main/STM32%20LAB%203%20-%20BUTTONS%20SWITCHES/vTraffic%20Light%20System.png)
-![Proteus](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/main/STM32%20LAB%205%20-%20UART%20ADC/UART-ADC.png)
+![STM32](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/lab-2/11.%20Digital%20Clock%20and%20Led%20Matrix%20System.png?raw=true)
+![C](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/lab-3/vTraffic%20Light%20System.png?raw=true)
+![Proteus](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/blob/lab-5/UART-ADC.png?raw=true)
 
 
 > Complete laboratory exercises for embedded systems programming using STM32F103C6 microcontroller
@@ -43,27 +43,26 @@ Collection of 5 laboratory projects covering embedded systems fundamentals to ad
 
 **Setup:**
 ```bash
-git clone https://github.com/yourusername/stm32-microcontroller-labs.git
-cd "STM32 LAB 1 - LED ANIMATION"
-# Open in STM32CubeIDE: File -> Open Projects from File System
+git clone https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT.git
+cd Microprocessor_Microcontroller_HCMUT
+
+# Chuyển sang nhánh của từng bài Lab: lab-1, lab-2, lab-3, lab-4 hoặc lab-5
+git checkout lab-1
+# Mở trong STM32CubeIDE: File -> Open Projects from File System
 ```
 
----
+## 📂 Branches & Structure
 
-## 📂 Structure
+Mỗi bài Lab được tách thành **1 nhánh riêng biệt** (đưa thẳng mã nguồn, mô phỏng Proteus và báo cáo của Lab đó ra thư mục gốc), còn nhánh **`main`** lưu tài liệu tổng hợp và phần tham khảo dùng chung:
 
-```
-Microprocessor_Microcontroller_HCMUT/
-├── STM32 LAB 1 - LED ANIMATION/
-│   ├── Ex1_ToggleLED/
-│   ├── Ex2_TrafficLight/
-│   ├── Ex3-10.../
-│   └── LAB1_Requirements.pdf
-├── STM32 LAB 2 - TIMER INTERRUPT/
-├── STM32 LAB 3 - BUTTONS SWITCHES/
-├── STM32 LAB 4 - COOPERATIVE SCHEDULER/
-└── STM32 LAB 5 - UART ADC/
-```
+| Branch / Path | Content | Video Demo |
+| :--- | :--- | :--- |
+| [`lab-1`](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/tree/lab-1) | **Lab 1: LED Animation** (`Ex1..Ex10`, Proteus, PDF & video mô phỏng) | [Playlist Demo](https://www.youtube.com/playlist?list=PLjC7oDqrPuf4-R2pAMepa9nnBLEWBrkZZ) |
+| [`lab-2`](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/tree/lab-2) | **Lab 2: Timer Interrupt & LED Scanning** (`EX1..EX10`, LCD/Matrix, PDF) | [YouTube Lab 2](https://www.youtube.com/watch?v=f7WQVmwXXTo) |
+| [`lab-3`](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/tree/lab-3) | **Lab 3: Buttons, Switches & FSM Traffic Light** (`TrafficLight_Controller`, `.pdsprj`, `FSM.drawio`) | [YouTube Lab 3](https://www.youtube.com/watch?v=9j0zZOdKnkM) |
+| [`lab-4`](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/tree/lab-4) | **Lab 4: Cooperative Scheduler** (`Cooperative_scheduler`, `LED_Blinking_Scheduler`, `TrafficLight_Controller_System_Scheduler`) | [Playlist Demo](https://www.youtube.com/playlist?list=PLjC7oDqrPuf4-R2pAMepa9nnBLEWBrkZZ) |
+| [`lab-5`](https://github.com/vophamk23/Microprocessor_Microcontroller_HCMUT/tree/lab-5) | **Lab 5: UART & ADC Communication** (`UART_FSM_STM32`, `.pdsprj`, sơ đồ, PDF) | [Playlist Demo](https://www.youtube.com/playlist?list=PLjC7oDqrPuf4-R2pAMepa9nnBLEWBrkZZ) |
+| `main` | `README.md`, `STM32 PROJECT MIDTERM/`, `vSLIDE Microcontroller/`, `vDebouncing Button/`, `vTime Interrupt/`, `Nucleo_Schematic.pdf`, `STM32F103RB_NUCLEO.pdf`, `LINK YUTUBE DEMO LAB.txt` | [Playlist Chung](https://www.youtube.com/playlist?list=PLjC7oDqrPuf4-R2pAMepa9nnBLEWBrkZZ) |
 
 ---
 
